@@ -132,7 +132,7 @@ Penjelasan lengkap ada di `docs/DESAIN_SATU_HALAMAN.md` dan `docs/EVALUASI_DAN_D
 
 ## Commit final
 
-- **Hash commit final:** `tempel-hash-yang-disalin`
+- **Hash commit final:** `92009cd`
 - **Tanggal commit:** `2026-12-16`
 
 ## Catatan penggunaan AI
