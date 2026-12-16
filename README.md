@@ -133,7 +133,7 @@ Penjelasan lengkap ada di `docs/DESAIN_SATU_HALAMAN.md` dan `docs/EVALUASI_DAN_D
 
 ## Commit final
 
-- **Hash commit final:** `92009cd`
+- **Hash commit final:** `696b7e0`
 - **Tanggal commit:** `2026-12-16`
 
 ## Catatan penggunaan AI
