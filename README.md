@@ -1,4 +1,5 @@
 # Capstone Project Blockchain — Topik 2: E-Delivery Order
+**Repositori:** https://github.com/nathasa17/capstone-e-delivery-order
 
 Proyek ini mengimplementasikan **E-Delivery Order** berbasis **Solidity** dan **Hardhat** untuk memastikan satu izin pengambilan barang tidak dapat digunakan dua kali. Hak tiap peran dan transisi status (`Belum terbit → Aktif → Digunakan`) ditegakkan langsung di *smart contract* (`contracts/EDeliveryOrder.sol`), bukan hanya di UI.
 
