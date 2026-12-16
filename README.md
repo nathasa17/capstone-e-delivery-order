@@ -132,8 +132,8 @@ Penjelasan lengkap ada di `docs/DESAIN_SATU_HALAMAN.md` dan `docs/EVALUASI_DAN_D
 
 ## Commit final
 
-- **Hash commit final:** `9e3b22894e026abba41fef804f6423a53bc8a6b0`
-- **Tanggal commit:** `[16/12/2026]`
+- **Hash commit final:** `tempel-hash-yang-disalin`
+- **Tanggal commit:** `2026-12-16`
 
 ## Catatan penggunaan AI
 
