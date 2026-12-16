@@ -1,0 +1,20 @@
+[
+  {
+    "idIzin": "DO-2026-001",
+    "referensiBarang": "SINTETIS-Karton Komponen Elektronik (40 Box, Lot A1)",
+    "operatorIndex": 1,
+    "catatanOffChain": "Data dummy untuk demo alur sukses & penolakan pemakaian ganda"
+  },
+  {
+    "idIzin": "DO-2026-002",
+    "referensiBarang": "SINTETIS-Suku Cadang Pompa Industri (15 Unit, Lot B2)",
+    "operatorIndex": 1,
+    "catatanOffChain": "Data dummy untuk demo penolakan aktor tidak berwenang saat status aktif"
+  },
+  {
+    "idIzin": "DO-2026-003",
+    "referensiBarang": "SINTETIS-Bahan Baku Kemasan Karton (120 Palet, Lot C3)",
+    "operatorIndex": 2,
+    "catatanOffChain": "Data dummy opsional untuk pengujian lintas operator gudang"
+  }
+]

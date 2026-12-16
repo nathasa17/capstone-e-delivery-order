@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "network": "hardhat",
+    "chainId": 31337,
+    "timestamp": "2026-12-16T11:22:58.218Z",
+    "ulanganPerOperasi": 5,
+    "catatanBatasHasil": "Pengukuran dilakukan pada jaringan lokal Hardhat (automining, tanpa propagasi P2P dan tanpa antrean mempool). Latensi lokal ini tidak boleh disamakan dengan finality jaringan blockchain produksi."
+  },
+  "terbitkanIzin": {
+    "raw": [
+      {
+        "ulangan": 1,
+        "idIzin": "DO-BMK-2026-001",
+        "txHash": "0xedd4d5365b70f5d73028c164470be2a36561b64a1f9272abe3510b8a978c4882",
+        "gasUsed": 231993,
+        "submitToReceiptMs": 3.552,
+        "effectiveGasPriceWei": "1769011068",
+        "executionCostWei": "410398184698524",
+        "executionCostEth": "0.000410398184698524"
+      },
+      {
+        "ulangan": 2,
+        "idIzin": "DO-BMK-2026-002",
+        "txHash": "0x6083ad1622b841c6ca598e8bcfb0fec662d7b0e611bda8b85453d24ecf3b147c",
+        "gasUsed": 231993,
+        "submitToReceiptMs": 1.472,
+        "effectiveGasPriceWei": "1518157844",
+        "executionCostWei": "352201992703092",
+        "executionCostEth": "0.000352201992703092"
+      },
+      {
+        "ulangan": 3,
+        "idIzin": "DO-BMK-2026-003",
+        "txHash": "0x362e723d0279f2b45516fbb323284a3390d529ad77d3366671a9b589203f7757",
+        "gasUsed": 231993,
+        "submitToReceiptMs": 1.388,
+        "effectiveGasPriceWei": "1349133534",
+        "executionCostWei": "312989535953262",
+        "executionCostEth": "0.000312989535953262"
+      },
+      {
+        "ulangan": 4,
+        "idIzin": "DO-BMK-2026-004",
+        "txHash": "0x9f9d807b870aa34f1b75fc666097981e0d4c1369cb985fa8ff105b0afd3eae5b",
+        "gasUsed": 231993,
+        "submitToReceiptMs": 1.28,
+        "effectiveGasPriceWei": "1235245352",
+        "executionCostWei": "286568274946536",
+        "executionCostEth": "0.000286568274946536"
+      },
+      {
+        "ulangan": 5,
+        "idIzin": "DO-BMK-2026-005",
+        "txHash": "0x2d98acf299855fcab8897c74de28f78ec84b0a4e9fdfdd0de257e629a124c02c",
+        "gasUsed": 231993,
+        "submitToReceiptMs": 1.349,
+        "effectiveGasPriceWei": "1158507764",
+        "executionCostWei": "268765691693652",
+        "executionCostEth": "0.000268765691693652"
+      }
+    ],
+    "gasStats": {
+      "min": 231993,
+      "max": 231993,
+      "median": 231993
+    },
+    "latencyMsStats": {
+      "min": 1.28,
+      "max": 3.552,
+      "median": 1.388
+    }
+  },
+  "gunakanIzin": {
+    "raw": [
+      {
+        "ulangan": 1,
+        "idIzin": "DO-BMK-2026-001",
+        "txHash": "0x0c3f7af140946de68d2005c7680fdbb2f2c1c356ab7b36451e3fd43d62057abd",
+        "gasUsed": 52872,
+        "submitToReceiptMs": 1.444,
+        "effectiveGasPriceWei": "1673628040",
+        "executionCostWei": "88488061730880",
+        "executionCostEth": "0.00008848806173088"
+      },
+      {
+        "ulangan": 2,
+        "idIzin": "DO-BMK-2026-002",
+        "txHash": "0x8b8ecb3ec28cdcf923a6639d624a976373d87d263ffa4f5eecc507422a87363a",
+        "gasUsed": 52872,
+        "submitToReceiptMs": 1.117,
+        "effectiveGasPriceWei": "1453888985",
+        "executionCostWei": "76870018414920",
+        "executionCostEth": "0.00007687001841492"
+      },
+      {
+        "ulangan": 3,
+        "idIzin": "DO-BMK-2026-003",
+        "txHash": "0xac2161a9dce4372e067e96719ad6f6240cb1c930d54fbeb4598d3acf72a06ff5",
+        "gasUsed": 52872,
+        "submitToReceiptMs": 1.539,
+        "effectiveGasPriceWei": "1305829328",
+        "executionCostWei": "69041808230016",
+        "executionCostEth": "0.000069041808230016"
+      },
+      {
+        "ulangan": 4,
+        "idIzin": "DO-BMK-2026-004",
+        "txHash": "0x62bd07ddd8c1c620ed05f7c08fe052ab08aa22bcbcd1f143efb46e5d8f322c7c",
+        "gasUsed": 52872,
+        "submitToReceiptMs": 1.015,
+        "effectiveGasPriceWei": "1206067080",
+        "executionCostWei": "63767178653760",
+        "executionCostEth": "0.00006376717865376"
+      },
+      {
+        "ulangan": 5,
+        "idIzin": "DO-BMK-2026-005",
+        "txHash": "0x6e77197897582853ad46c33032cc5f8d1e84aee9b18d55c7500db1abed0e38a7",
+        "gasUsed": 52872,
+        "submitToReceiptMs": 1.234,
+        "effectiveGasPriceWei": "1138847514",
+        "executionCostWei": "60213145760208",
+        "executionCostEth": "0.000060213145760208"
+      }
+    ],
+    "gasStats": {
+      "min": 52872,
+      "max": 52872,
+      "median": 52872
+    },
+    "latencyMsStats": {
+      "min": 1.015,
+      "max": 1.539,
+      "median": 1.234
+    }
+  }
+}

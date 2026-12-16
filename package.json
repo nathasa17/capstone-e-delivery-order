@@ -1,0 +1,20 @@
+{
+  "name": "capstone-e-delivery-order",
+  "version": "1.0.0",
+  "description": "Capstone Project Blockchain Perbanas — Topik 2: E-Delivery Order (Solidity + Hardhat)",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "benchmark": "hardhat run scripts/benchmark.js",
+    "benchmark:local": "hardhat run scripts/benchmark.js --network localhost",
+    "ui": "npx http-server frontend -p 3000 -c-1"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.15",
+    "http-server": "^14.1.1"
+  }
+}

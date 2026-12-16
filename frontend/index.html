@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-Delivery Order — Demo</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/ethers@6.13.4/dist/ethers.umd.min.js"></script>
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+  <div><h1>E-Delivery Order</h1><p>Satu izin pengambilan, satu kali pakai. Capstone Blockchain Perbanas, topik 2.</p></div>
+  <div class="bar-r"><select id="mode" aria-label="Mode koneksi"><option value="hardhat">Hardhat localhost</option><option value="metamask">MetaMask</option></select><span id="badge" class="pill">Belum terhubung</span></div>
+</div></header>
+
+<main class="wrap">
+<p class="note"><b>Batas bukti:</b> status <i>Digunakan</i> hanya membuktikan izin digital ditandai terpakai oleh operator yang ditunjuk. Ini bukan bukti barang fisik sudah diambil. Semua akun dan data bersifat sintetis.</p>
+
+<section class="card">
+  <h2>Akun aktif</h2>
+  <div id="roles" class="roles"></div>
+  <p class="meta">Alamat: <code id="addr">-</code> &nbsp; Kontrak: <code id="caddr">-</code></p>
+</section>
+
+<section class="stats">
+  <div><b id="stTotal">0</b><span>Izin terdaftar</span></div>
+  <div><b id="stAktif">0</b><span>Aktif</span></div>
+  <div><b id="stPakai">0</b><span>Sudah digunakan</span></div>
+</section>
+
+<div class="cols">
+  <section class="card">
+    <h2>Terbitkan izin</h2>
+    <p class="warn" id="warnTerbit"></p>
+    <form id="formTerbit">
+      <label for="inId">ID izin</label><input id="inId" required placeholder="DO-2026-004">
+      <label for="inRef">Referensi barang</label><input id="inRef" required placeholder="SINTETIS-Karton Komponen (20 Box)">
+      <label for="inOp">Operator gudang yang ditunjuk</label><input id="inOp" required placeholder="0x...">
+      <div class="chips"><button type="button" class="chip" id="fillA">Operator A</button><button type="button" class="chip" id="fillB">Operator B</button></div>
+      <button class="btn" type="submit">Terbitkan izin</button>
+    </form>
+  </section>
+
+  <section class="card">
+    <h2>Periksa dan gunakan izin</h2>
+    <div class="row"><input id="inCek" placeholder="ID izin, mis. DO-2026-001" aria-label="ID izin"><button class="btn ghost" id="btnCek">Periksa</button></div>
+    <ol class="steps" id="steps"><li data-s="0">Belum terbit</li><li data-s="1">Aktif</li><li data-s="2">Digunakan</li></ol>
+    <dl class="detail" id="detail"><dt>Barang</dt><dd id="dRef">-</dd><dt>Operator sah</dt><dd><code id="dOp">-</code></dd><dt>Diterbitkan</dt><dd id="dT1">-</dd><dt>Digunakan</dt><dd id="dT2">-</dd></dl>
+    <p class="warn" id="warnPakai"></p>
+    <button class="btn" id="btnPakai">Tandai izin digunakan</button>
+  </section>
+</div>
+
+<div class="cols">
+  <section class="card"><h2>Hasil transaksi</h2><div id="log" class="log"><p class="empty">Belum ada transaksi. Terbitkan izin atau tandai izin digunakan, hasilnya muncul di sini.</p></div></section>
+  <section class="card"><h2>Riwayat event on-chain</h2><ul id="events" class="events"><li class="empty">Belum ada event.</li></ul></section>
+</div>
+
+<section class="card">
+  <h2>Daftar izin</h2>
+  <div class="tw"><table><thead><tr><th>ID izin</th><th>Barang</th><th>Operator sah</th><th>Status</th></tr></thead><tbody id="rows"><tr><td colspan="4" class="empty">Memuat data...</td></tr></tbody></table></div>
+</section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
